@@ -1,0 +1,23 @@
+:root{--bg:#f2f2f7;--card:#fff;--ink:#1c1b1f;--mute:#5f5e66;--line:#e3e2e8;--brand:#0b57d0;--on:#fff;--ok:#146c2e;--bad:#b3261e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--ink:#f2f2f7;--mute:#a1a1a8;--line:#38383a;--brand:#a8c7fa;--on:#062e6f;--ok:#6dd58c;--bad:#f2b8b5;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,Roboto,'Segoe UI',sans-serif}
+main{max-width:38rem;margin:auto;padding:3rem 1rem}
+h1{font-size:2.25rem;margin:0;letter-spacing:-.02em}p{color:var(--mute);margin:.25rem 0 1.5rem}
+h2{font-size:.95rem;color:var(--mute);margin:1.75rem 1rem .5rem;font-weight:600}
+input,button{font:inherit;color:inherit}
+.search{display:flex;gap:.5rem;background:var(--card);padding:.4rem;border-radius:2rem}
+.search input{flex:1;min-width:0;border:0;background:none;padding:0 1rem}
+button{cursor:pointer;border:0;border-radius:2rem;padding:.65rem 1.25rem;background:var(--card)}
+.main{background:var(--brand);color:var(--on);font-weight:600}
+button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1rem}
+.switch{appearance:none;width:51px;height:31px;border-radius:31px;background:var(--line);position:relative;cursor:pointer;flex:none}
+.switch::after{content:'';position:absolute;width:27px;height:27px;border-radius:50%;background:#fff;top:2px;left:2px;transition:left .2s;box-shadow:0 1px 3px #0004}
+.switch:checked{background:var(--brand)}.switch:checked::after{left:22px}
+.chips{display:flex;gap:.5rem;overflow-x:auto}.chips button{flex:none;font-size:.9rem}
+.group{background:var(--card);border-radius:1rem;overflow:hidden}
+.group .row+.row{border-top:1px solid var(--line)}
+.row span:first-child{overflow-wrap:anywhere;min-width:0}
+.value{color:var(--mute);text-align:right}.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
